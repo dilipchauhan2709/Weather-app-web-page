@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+  
+  
+</head>
+
+<body>
+  <div class="weather-container">
+    <h1>🌤️ Weather App</h1>
+    <input type="text" id="cityInput" placeholder="Enter city name">
+    <button onclick="getWeatherByCity()">Search</button>
+    <div class="weather-info" id="weatherInfo"></div>
+    <div class="error" id="errorMsg"></div>
+    <div class="attribution">
+      Weather data from <a href="https://openweathermap.org/" target="_blank">OpenWeatherMap</a>
+    </div>
+    <p>&copy; Design & Develop by Dilip Chauhan.</p>
+  </div>
+<script src="script.js"></script>
+</body>
+</html>
